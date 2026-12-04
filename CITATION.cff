@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo dataset and replay code used for these results."
+type: dataset
+title: "Evaluating Indoor Positioning Continuity: A Survey of Indoor–Outdoor Transitions and Visual Tracking Loss — Research data and replay code"
+authors:
+  - family-names: Jukaku
+    given-names: Muhammed Luqman
+    orcid: "https://orcid.org/0009-0005-3845-8118"
+  - family-names: Mohammed
+    given-names: Shayan
+version: "2.0"
+date-released: 2026-12-04
+doi: "10.5281/zenodo.24816586"
+url: "https://zenodo.org/records/24816586"
